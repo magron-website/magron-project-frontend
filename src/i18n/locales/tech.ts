@@ -38,6 +38,10 @@ const tech = {
         title: 'OLED 증착로봇\n자성유체 씰 교육자료',
         description: 'OLED 증착 이송 로봇에 쓰이는 고온 자성유체 씰의 사용처·작동 원리와 핵심 소재 MFS-6022를 설명한 제품 교육자료',
       },
+      9: {
+        title: '페로 그리스\nMFG-50 TDS',
+        description: '흐르지 않는 그리스 형태의 자성유체 MFG-50 — 씰링·윤활 겸용, 증기압 1×10⁻¹⁰ Pa, 유동점 −90 °C',
+      },
     },
     heading: '기술정보',
     lead: '시험기관 측정 데이터와 기술노트를 확인하실 수 있습니다.',
@@ -85,6 +89,10 @@ const tech = {
         title: 'OLED Robot\nFerrofluid Seal Guide',
         description: 'Training guide on high-temperature ferrofluid seals in OLED evaporation transfer robots and the core material MFS-6022.',
       },
+      9: {
+        title: 'Ferro Grease\nMFG-50 TDS',
+        description: 'MFG-50, a non-flowing grease-form ferrofluid for sealing and lubrication — vapor pressure 1×10⁻¹⁰ Pa, pour point −90 °C.',
+      },
     },
     heading: 'Technical Info',
     lead: 'Technical notes and data verified by accredited testing institutes.',
@@ -131,6 +139,10 @@ const tech = {
       8: {
         title: 'OLED 蒸镀机器人\n磁流体密封件培训资料',
         description: '介绍高温磁流体密封件在 OLED 蒸镀传输机器人中的应用、工作原理及核心材料 MFS-6022 的产品培训资料。',
+      },
+      9: {
+        title: '磁性润滑脂\nMFG-50 TDS',
+        description: '不流动的润滑脂形态磁流体 MFG-50，密封与润滑合二为一，蒸气压 1×10⁻¹⁰ Pa，倾点 −90 °C。',
       },
     },
     heading: '技术信息',

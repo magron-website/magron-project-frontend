@@ -47,5 +47,12 @@ function slugFromPdfUrl(pdfUrl: string): string {
 /** The pre-rendered cover for `pdfUrl`, or null if it hasn't been captured yet. */
 export function getTechCover(pdfUrl: string): string | null {
   if (!pdfUrl) return null
-  return techCovers[slugFromPdfUrl(pdfUrl)] ?? null
+  const slug = slugFromPdfUrl(pdfUrl)
+  return techCovers[slug] ?? revisedCovers[`./${slug}.webp`] ?? null
 }
+
+/* 2026-12-05 언어별 새 판(11/7 제작본, 파일명 끝 -202611). 표지는 PDF 첫 장을 460px 로 찍어 둔 것. */
+const revisedCovers = import.meta.glob<string>('./*-202611.webp', {
+  eager: true,
+  import: 'default',
+})
