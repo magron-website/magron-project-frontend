@@ -57,24 +57,24 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   '/ferrofluid': {
     title: {
       ko: `유해가스 및 분진 차단용 자성유체 | ${BRAND.ko}`,
-      en: `Ferrofluid for Corrosive Gas & Dust Blocking | ${BRAND.en}`,
+      en: `Ferrofluid Seal Fluid for Vacuum & Corrosive Gas | ${BRAND.en}`,
       zh: `有害气体及粉尘阻隔用磁流体 | ${BRAND.zh}`,
     },
     description: {
       ko: '회전축 주변의 유해가스 누출·분진 유입·진공도 저하를 자성유체 기반 비접촉 씰링으로 차단합니다. 부식성/비부식성 가스용 MFF·MFS·MFH 시리즈를 제공합니다.',
-      en: 'Non-contact ferrofluid seals that stop gas leaks, dust ingress, and vacuum loss at rotating shafts. MFF/MFS/MFH series for corrosive or inert gases.',
+      en: 'Ferrofluid for non-contact rotary-shaft seals. PFPE MFF-M for corrosive gas (vapor pressure ≤1.5×10⁻¹⁰ Pa at 20℃); MFS silicone and MFH hydrocarbon series.',
       zh: '采用磁流体非接触密封，阻隔旋转轴周围的有害气体泄漏、粉尘侵入与真空度下降。提供适用于腐蚀性/非腐蚀性气体的 MFF·MFS·MFH 系列。',
     },
   },
   '/feedthrough': {
     title: {
       ko: `Ferrofluid 진공 피드스루 (Feedthrough) | ${BRAND.ko}`,
-      en: `Ferrofluid Vacuum Feedthrough | ${BRAND.en}`,
+      en: `Magnetic Fluid Sealed Rotary Vacuum Feedthrough | ${BRAND.en}`,
       zh: `磁流体真空馈通 (Feedthrough) | ${BRAND.zh}`,
     },
     description: {
       ko: '자성유체 씰이 적용된 진공 회전 도입기(Feedthrough)로, 진공·가스 환경에서 회전 운동을 안정적으로 전달하면서 누설을 차단합니다.',
-      en: 'Ferrofluid-sealed rotary vacuum feedthroughs that transmit rotary motion in vacuum/gas environments while sealing against leakage.',
+      en: 'Ferrofluid-sealed rotary vacuum feedthroughs: helium leak <10⁻¹² Pa·m³/s, vacuum to 10⁻⁶ Pa, 0–150℃. Flange, hollow-shaft and coaxial types, made to order.',
       zh: '采用磁流体密封的真空旋转馈通装置，在真空/气体环境中稳定传递旋转运动，同时阻隔气体、粉尘与污染物的泄漏。',
     },
   },
