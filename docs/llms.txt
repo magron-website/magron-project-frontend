@@ -1,0 +1,33 @@
+# MAGRON Co., Ltd. ((주)마그론)
+
+> MAGRON is a Korean manufacturer of ferrofluid (magnetic fluid) and ferrofluid-based components, founded in 2004 in Ansan, Gyeonggi-do, South Korea. It makes ferrofluid for non-contact rotary-shaft sealing, ferrofluid-sealed vacuum feedthroughs, permanent magnets, Mag-oil (reel-maintenance ferrofluid), and piezoelectric / conductive printed-electronics inks, and supplies them worldwide to the semiconductor, display, solar cell, electronics, automotive, aerospace and research-equipment industries.
+
+Key facts:
+- Company: MAGRON Co., Ltd. ((주)마그론), founded 2004, Business Reg. No. 134-86-16662
+- Address: #403, Bldg 3, Gyeonggi Technopark, 705 Haean-ro, Sangnok-gu, Ansan-si, Gyeonggi-do 15588, Republic of Korea
+- Contact: magron@magron.co.kr · Overseas +82-31-500-4632 · Korea 031-500-4633 · Fax 031-500-4631
+- Languages: English, Korean, Chinese. Video calls available for overseas customers.
+- Ferrofluid series: MFF and MFF-M (PFPE carrier, for corrosive / reactive gases), MFS (silicone), MFH (hydrocarbon)
+- Independent test data: heat resistance by TGA/DTA at KITECH; vapor pressure by OECD TG 104 effusion method at KOPTRI
+- Custom specifications and small quantities are reviewed on request.
+
+## Products
+
+- [Ferrofluid for corrosive gas & dust blocking](https://magron.kr/en/ferrofluid/): Ferrofluid that forms a liquid O-ring around a rotating shaft, blocking gas leakage, dust ingress and vacuum loss without contact. MFF/MFF-M (PFPE) for corrosive gases has vapor pressure of 1.5×10⁻¹⁰ Pa or lower at 20 ℃ and a 1 wt% weight-loss temperature above 280 ℃. MFS (silicone) and MFH (hydrocarbon) cover non-corrosive gases. Used in CVD, PVD, sputtering, ion implantation, single-crystal growth and other vacuum process equipment.
+- [Ferrofluid vacuum feedthrough](https://magron.kr/en/feedthrough/): Magnetic-fluid-sealed rotary vacuum feedthroughs. Helium leakage below 10⁻¹² Pa·m³/s, attainable vacuum on the order of 10⁻⁶ Pa, operating temperature 0–150 ℃. Miniature rotary, through-hole, flange-mount, heavy-duty, hollow-shaft cartridge and cantilever types, plus a three-axis coaxial spindle with 50 mm linear stroke for cluster tools, 300 mm wafer and in-vacuum transfer robots. Made to order by shaft diameter, speed, vacuum level, flange and gas type.
+- [Permanent magnets](https://magron.kr/en/magnet/): NdFeB (sintered N33–N52 up to EH grades rated to 200 ℃; bonded BNP compression-molded and BNI injection-molded), SmCo (250–350 ℃), AlNiCo and ferrite. Property tables by grade; custom shapes and magnetization.
+- [Mag-oil for fishing reels](https://magron.kr/en/magoil/): Silicone-based ferrofluid that replenishes the magnetic seal of fishing reels built with a MAGSEALED-type structure, blocking seawater, salt and dust. 1 ml (1.2 g) bottle; bulk orders available.
+- [Piezo and conductive inks](https://magron.kr/en/piezo-ink/): 14 functional inks for printed electronics — piezoelectric and piezoresistive pressure-sensing inks, silver, copper and carbon conductive inks (the copper ink cures at low temperature and stays bendable for flexible circuits), and magnetic inks, each with a TDS. Screen-printable on PVC, PET, TPU, polycarbonate and polyurethane; suitable for In-Mold Electronics, wearable sensors and smart textiles. Formulations can be tuned.
+- [Ferrofluid education kit](https://magron.kr/en/education/): Hands-on kit for teaching ferrofluid behaviour in classes, labs and exhibitions.
+- [Large ferrofluid display](https://magron.kr/en/display/): Large kinetic ferrofluid display for exhibitions, promotion and art installations.
+
+## Technical documents
+
+- [Technical information and test reports](https://magron.kr/en/tech/): MFF-M ferrofluid vapor-pressure technical note, KOPTRI vapor-pressure test report, TGA raw data (PDF).
+- [About MAGRON](https://magron.kr/en/company/): Company profile, product lines and industries served.
+
+## Optional
+
+- Korean site: https://magron.kr/ · Chinese site: https://magron.kr/zh/
+- Sitemap: https://magron.kr/sitemap.xml
+- YouTube: https://www.youtube.com/@magronkorea7396
