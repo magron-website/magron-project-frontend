@@ -12,7 +12,7 @@ const tech = {
       2: {
         title: 'PFPE Ferrofluid TDS',
         titleSub: '내열성, 증기압 요약 자료',
-        description: '6대 핵심 강점과 제품 라인업, 시험 검증 데이터를 담은 기술 브로슈어',
+        description: '6대 핵심 강점과 시험기관 검증 데이터를 정리한 MFF-M 요약본',
       },
       3: {
         title: 'Ferrofluid\n증기압 기술노트',
@@ -63,7 +63,7 @@ const tech = {
       2: {
         title: 'PFPE Ferrofluid TDS',
         titleSub: 'Heat resistance & vapor pressure',
-        description: 'Brochure covering six core strengths and the product lineup.',
+        description: 'MFF-M summary of six core strengths and accredited test data.',
       },
       3: {
         title: 'Ferrofluid\nVapor Pressure Note',
@@ -114,7 +114,7 @@ const tech = {
       2: {
         title: 'PFPE Ferrofluid TDS',
         titleSub: '耐热性・蒸气压摘要资料',
-        description: '包含六大核心优势、产品阵容与权威机构验证数据的技术营销手册。',
+        description: '汇总六大核心优势与权威机构验证数据的 MFF-M 摘要资料。',
       },
       3: {
         title: 'Ferrofluid\n蒸气压技术说明',

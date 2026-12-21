@@ -51,8 +51,8 @@ export function getTechCover(pdfUrl: string): string | null {
   return techCovers[slug] ?? revisedCovers[`./${slug}.webp`] ?? null
 }
 
-/* 2026-12-05 언어별 새 판(11/7 제작본, 파일명 끝 -202611). 표지는 PDF 첫 장을 460px 로 찍어 둔 것. */
-const revisedCovers = import.meta.glob<string>('./*-202611.webp', {
+/* 언어별 새 판 표지: -202611(11/7 제작본, 12/5 게시)·-202612(12/18~21 개정본). PDF 첫 장을 460px 로 찍어 둔 것. */
+const revisedCovers = import.meta.glob<string>(['./*-202611.webp', './*-202612.webp'], {
   eager: true,
   import: 'default',
 })
