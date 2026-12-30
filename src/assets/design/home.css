@@ -1347,3 +1347,127 @@
     font-size: 22px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   2026-12-30 "폰트가 너무 얇고 크기도 애매하다": 홈에 남아 있던 얇은 명조(조선일보명조)를
+   본문·메뉴와 같은 고딕(IBM Plex Sans KR)으로 통일한다. 구역 제목은 굵게·한 크기, 항목 제목도 한 크기.
+   되돌리려면 이 블록만 지우면 된다.
+   -------------------------------------------------------------------------- */
+.home .home-visual__message,
+.home .roll__title,
+.home .roll__subtitle,
+.home .roll__description,
+.home .roll__button,
+.home .product-scroll__heading,
+.home .product-scroll__message,
+.home .product-scroll__tile-label,
+.home .product-scroll__tile-title,
+.home .product-scroll__tile-brand,
+.home .home-catalog__title,
+.home .home-catalog__item-title,
+.home .home-catalog__book-hint,
+.home .home-catalog__message,
+.home .home-catalog__download-text,
+.home .home-catalog__keywords,
+.home .home-tech__title,
+.home .home-tech__lead,
+.home .home-tech__message,
+.home .home-tech__more,
+.home .home-tech .tech-doc__title,
+.home .home-tech .tech-doc__hint,
+.home .home-tech .tech-doc__desc,
+.home .home-tech .tech-doc__download-text {
+  font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+
+/* 구역 제목 넷(제품·카탈로그·기술정보·연락처)은 같은 크기·굵기 */
+.home .product-scroll__heading,
+.home .home-catalog__title,
+.home .home-tech__title,
+.home .home-contact__title {
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.home .roll__title,
+.home .product-scroll__tile-title,
+.home .home-catalog__item-title,
+.home .home-tech .tech-doc__title {
+  font-weight: 500;
+}
+
+.home .roll__title {
+  letter-spacing: -0.01em;
+}
+
+.home .roll__subtitle,
+.home .roll__button,
+.home .product-scroll__tile-label {
+  font-weight: 500;
+}
+
+.home .home-tech__lead,
+.home .home-tech .tech-doc__desc {
+  color: #3f3f46;
+}
+
+.home .home-catalog__item-bracket,
+.home .home-tech .tech-doc__title-bracket {
+  font-weight: 400;
+}
+
+@media (max-width: 560px) {
+  .home .home-contact__title {
+    font-size: 26px;
+  }
+
+  .home .home-catalog__item-title,
+  .home .home-tech .tech-doc__title {
+    font-size: 11.5px;
+    line-height: 1.3;
+    min-height: calc(4 * 1.3 * 11.5px);
+  }
+
+  .home .home-catalog__item-bracket,
+  .home .home-tech .tech-doc__title-bracket {
+    font-size: 20px;
+  }
+
+  .home .home-catalog__download-text,
+  .home .home-tech .tech-doc__download-text {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .home .product-scroll__heading,
+  .home .home-catalog__title,
+  .home .home-tech__title,
+  .home .home-contact__title {
+    font-size: 52px;
+  }
+
+  .home .home-catalog__item-title,
+  .home .home-tech .tech-doc__title {
+    font-size: clamp(13px, 10cqw, 17.8px);
+    line-height: 1.3;
+  }
+
+  .home .home-catalog__item-bracket,
+  .home .home-tech .tech-doc__title-bracket {
+    font-size: clamp(13px, 10cqw, 20px);
+  }
+
+  .home .home-tech .tech-doc__desc {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}
+
+/* 칸이 가장 좁은 폭에서 굵은 고딕 Download 가 버튼보다 넓어지지 않게 */
+@media (min-width: 901px) and (max-width: 1024px) {
+  .home .home-catalog__download-text,
+  .home .home-tech .tech-doc__download-text {
+    font-size: 14px;
+  }
+}
