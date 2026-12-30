@@ -49,9 +49,9 @@ export const PAGE_ANSWERS: Record<string, PageAnswers> = {
         zh: 'MAGRON 生产哪些产品？',
       },
       answer: {
-        ko: '2004년 설립된 한국의 자성유체 제조사로, PFPE·실리콘·하이드로카본 자성유체와 자성유체 씰 진공 피드스루, 낚시 릴용 맥오일, 영구자석, 압전·전도성 잉크, 자성유체 디스플레이 키트를 만듭니다. MFF-M 자성유체는 20℃ 증기압 1.5×10⁻¹⁰ Pa 이하, 피드스루는 도달 진공도 10⁻⁶ Pa입니다.',
-        en: 'MAGRON is a Korean ferrofluid manufacturer founded in 2004. It makes PFPE, silicone and hydrocarbon ferrofluids, ferrofluid-sealed vacuum feedthroughs, Mag-oil for fishing reels, permanent magnets, piezo and conductive inks, and ferrofluid display kits. Its MFF-M ferrofluid has a vapor pressure of 1.5×10⁻¹⁰ Pa or lower at 20℃, and its feedthroughs reach 10⁻⁶ Pa.',
-        zh: 'MAGRON 是 2004 年成立的韩国磁流体制造商，生产 PFPE·硅系·碳氢系磁流体、磁流体密封真空馈通、渔轮用 Mag-oil、永磁体、压电与导电油墨以及磁流体展示套件。MFF-M 磁流体 20℃ 蒸气压不高于 1.5×10⁻¹⁰ Pa，馈通可达真空度 10⁻⁶ Pa。',
+        ko: '2004년 설립된 한국의 자성유체 제조사로, PFPE·실리콘·하이드로카본 자성유체와 자성유체 씰 진공 피드스루, 낚시 릴용 맥오일, 영구자석, 압전·전도성 잉크, 자성유체 디스플레이 키트를 만듭니다. MFF-M 자성유체는 20℃ 증기압 5×10⁻¹¹ Pa 미만, 피드스루는 도달 진공도 10⁻⁶ Pa입니다.',
+        en: 'MAGRON is a Korean ferrofluid manufacturer founded in 2004. It makes PFPE, silicone and hydrocarbon ferrofluids, ferrofluid-sealed vacuum feedthroughs, Mag-oil for fishing reels, permanent magnets, piezo and conductive inks, and ferrofluid display kits. Its MFF-M ferrofluid has a vapor pressure of less than 5×10⁻¹¹ Pa at 20℃, and its feedthroughs reach 10⁻⁶ Pa.',
+        zh: 'MAGRON 是 2004 年成立的韩国磁流体制造商，生产 PFPE·硅系·碳氢系磁流体、磁流体密封真空馈通、渔轮用 Mag-oil、永磁体、压电与导电油墨以及磁流体展示套件。MFF-M 磁流体 20℃ 蒸气压低于 5×10⁻¹¹ Pa，馈通可达真空度 10⁻⁶ Pa。',
       },
     },
     faqs: [
@@ -302,9 +302,9 @@ export const PAGE_ANSWERS: Record<string, PageAnswers> = {
         zh: '磁流体密封解决什么问题？',
       },
       answer: {
-        ko: '자성유체 씰은 회전축 둘레에 자기장으로 붙잡힌 액체 O-ring을 만들어, 축이 도는 동안에도 유해가스 누출과 분진 유입, 진공도 저하를 막습니다. 부식성 가스용 MFF·MFF-M(PFPE 계열)은 20℃ 증기압 1.5×10⁻¹⁰ Pa 이하, 1wt% 중량손실 온도 280℃ 이상이며, 비부식성 가스용으로는 MFS(실리콘)·MFH(하이드로카본) 시리즈를 공급합니다.',
-        en: 'A ferrofluid seal forms a liquid O-ring held in place by a magnetic field around a rotating shaft, blocking corrosive-gas leakage, dust ingress, and vacuum loss while the shaft keeps turning. The MFF/MFF-M series (PFPE) for corrosive gases holds a vapor pressure of 1.5×10⁻¹⁰ Pa or lower at 20℃ and a 1 wt% weight-loss temperature above 280℃; the MFS (silicone) and MFH (hydrocarbon) series cover non-corrosive gases.',
-        zh: '磁流体密封在旋转轴周围形成由磁场固定的液态 O 型圈，即使轴持续旋转也能阻隔有害气体泄漏、粉尘侵入与真空度下降。腐蚀性气体用 MFF·MFF-M（PFPE 系列）在 20℃ 下蒸气压低于 1.5×10⁻¹⁰ Pa、1wt% 失重温度高于 280℃；非腐蚀性气体则提供 MFS（硅系）·MFH（碳氢系）系列。',
+        ko: '자성유체 씰은 회전축 둘레에 자기장으로 붙잡힌 액체 O-ring을 만들어, 축이 도는 동안에도 유해가스 누출과 분진 유입, 진공도 저하를 막습니다. 부식성 가스용 MFF·MFF-M(PFPE 계열)은 20℃ 증기압 5×10⁻¹¹ Pa 미만, 1wt% 중량손실 온도 280℃ 이상이며, 비부식성 가스용으로는 MFS(실리콘)·MFH(하이드로카본) 시리즈를 공급합니다.',
+        en: 'A ferrofluid seal forms a liquid O-ring held in place by a magnetic field around a rotating shaft, blocking corrosive-gas leakage, dust ingress, and vacuum loss while the shaft keeps turning. The MFF/MFF-M series (PFPE) for corrosive gases holds a vapor pressure of less than 5×10⁻¹¹ Pa at 20℃ and a 1 wt% weight-loss temperature above 280℃; the MFS (silicone) and MFH (hydrocarbon) series cover non-corrosive gases.',
+        zh: '磁流体密封在旋转轴周围形成由磁场固定的液态 O 型圈，即使轴持续旋转也能阻隔有害气体泄漏、粉尘侵入与真空度下降。腐蚀性气体用 MFF·MFF-M（PFPE 系列）在 20℃ 下蒸气压低于 5×10⁻¹¹ Pa、1wt% 失重温度高于 280℃；非腐蚀性气体则提供 MFS（硅系）·MFH（碳氢系）系列。',
       },
     },
     faqs: [
@@ -363,9 +363,9 @@ export const PAGE_ANSWERS: Record<string, PageAnswers> = {
           zh: '耐腐蚀气体型磁流体密封与标准型有何不同？',
         },
         answer: {
-          ko: '차이는 베이스 오일(Carrier Fluid)입니다. 부식성·반응성 공정가스에는 화학적으로 안정한 PFPE 계열 MFF·MFF-M을 쓰며, 20℃ 증기압 1.5×10⁻¹⁰ Pa 이하, 1wt% 중량손실 온도 280℃ 이상입니다. 비부식성 가스에는 실리콘 계열 MFS나 하이드로카본 계열 MFH를 씁니다.',
-          en: 'The difference is the carrier fluid. For corrosive or reactive process gases MAGRON uses chemically inert PFPE-based MFF/MFF-M ferrofluid, with a vapor pressure of 1.5×10⁻¹⁰ Pa or lower at 20℃ and a 1 wt% weight-loss temperature above 280℃. For non-corrosive gases, silicone-based MFS or hydrocarbon-based MFH ferrofluid is used.',
-          zh: '区别在于载液。腐蚀性或反应性工艺气体使用化学惰性的 PFPE 系 MFF·MFF-M 磁流体，20℃ 蒸气压不高于 1.5×10⁻¹⁰ Pa，1wt% 失重温度高于 280℃。非腐蚀性气体则使用硅系 MFS 或碳氢系 MFH 磁流体。',
+          ko: '차이는 베이스 오일(Carrier Fluid)입니다. 부식성·반응성 공정가스에는 화학적으로 안정한 PFPE 계열 MFF·MFF-M을 쓰며, 20℃ 증기압 5×10⁻¹¹ Pa 미만, 1wt% 중량손실 온도 280℃ 이상입니다. 비부식성 가스에는 실리콘 계열 MFS나 하이드로카본 계열 MFH를 씁니다.',
+          en: 'The difference is the carrier fluid. For corrosive or reactive process gases MAGRON uses chemically inert PFPE-based MFF/MFF-M ferrofluid, with a vapor pressure of less than 5×10⁻¹¹ Pa at 20℃ and a 1 wt% weight-loss temperature above 280℃. For non-corrosive gases, silicone-based MFS or hydrocarbon-based MFH ferrofluid is used.',
+          zh: '区别在于载液。腐蚀性或反应性工艺气体使用化学惰性的 PFPE 系 MFF·MFF-M 磁流体，20℃ 蒸气压低于 5×10⁻¹¹ Pa，1wt% 失重温度高于 280℃。非腐蚀性气体则使用硅系 MFS 或碳氢系 MFH 磁流体。',
         },
       },
       {
