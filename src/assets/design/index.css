@@ -223,18 +223,7 @@ html[lang='en'] body {
   }
 
   body .home-header__logo-img {
-    width: 88px;
-    height: 88px;
-  }
-
-  /* 화면 배율 0.75가 걸려 있으므로 59 x 0.75 = 약 44px로 보인다.
-     (로고 후보 비교에서 고른 크기) */
-  body .home-header__brand-name {
-    font-size: 59px;
-  }
-
-  body .home-header__brand-tagline {
-    font-size: 24px;
+    height: 92px;
   }
 
   body .home-header__nav-item {

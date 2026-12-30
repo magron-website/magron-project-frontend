@@ -84,11 +84,15 @@ export default function Header() {
       <div className="home-header__bg" />
       <div className="home-header__inner">
         <Link to={lp('/')} className="home-header__left" aria-label={t('ariaHome')}>
-          <img className="home-header__logo-img" src={homeImages.logo} alt="MAGRON" />
-          <div className="home-header__brand">
-            <span className="home-header__brand-name">MAGRON</span>
-            <span className="home-header__brand-tagline">{t('brandTagline')}</span>
-          </div>
+          {/* 회사 원본 로고(심볼 + MAGRON + Specialized magnetic material) 한 장. 2026-12-30 지시.
+              예전에는 심볼 그림 + 웹 글씨(Archivo Black) + "Ferrofluid" 문구였다. */}
+          <img
+            className="home-header__logo-img"
+            src={homeImages.logo}
+            alt="MAGRON Specialized magnetic material"
+            width={1530}
+            height={330}
+          />
         </Link>
 
         <nav className="home-header__nav" aria-label={t('nav.products')}>

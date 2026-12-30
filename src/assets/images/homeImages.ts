@@ -6,7 +6,7 @@
  * pulled down and are served from our own bundle. Each file is stored at 2x its
  * display size for retina; all seven together are ~21 KB. */
 import contactBgImage from './contactus.webp'
-import logoImage from './site/logo.png'
+import logoImage from './site/magron-logo.svg'
 import flagKorImage from './site/flag-kor.png'
 import flagEngImage from './site/flag-eng.png'
 import flagChnImage from './site/flag-chn.png'

@@ -77,41 +77,19 @@
   transform: scale(1.05);
 }
 
+/* 원본 로고 비율 1530 × 330 — 높이만 정하고 폭은 비율대로 */
 .home-header__logo-img {
-  width: 68px;
-  height: 68px;
+  width: auto;
+  height: 60px;
   object-fit: contain;
   flex-shrink: 0;
 }
 
-.home-header__brand {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-}
-
-.home-header__brand-name {
-  /* Haettenschweiler(초압축)에서 교체. 헤더 배경이 밝은 회색(#f4f4f5)인데
-     글자에 흰색 2px 윤곽선을 둘러서 획을 안쪽에서 깎아먹고 있었다 —
-     좁은 획이 더 가늘어져 안 읽혔다. 윤곽선·그림자를 걷어내고 폭이 넓고
-     획이 굵은 Archivo Black으로 바꿔 단색으로 둔다. */
-  font-family: 'Archivo Black', 'Arial Black', sans-serif;
-  font-weight: 400;
-  color: #16299c;
-  -webkit-font-smoothing: antialiased;
-  font-size: 40px;
-  letter-spacing: -0.01em;
-  line-height: 1.1;
-  white-space: nowrap;
-}
-
-.home-header__brand-tagline {
-  color: #205694;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.2;
-  white-space: nowrap;
+/* 메뉴가 한 줄로 나오는 가장 좁은 폭 — 로고가 메뉴와 겹치지 않게 */
+@media (min-width: 861px) and (max-width: 1024px) {
+  .home-header__logo-img {
+    height: 46px;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -345,12 +323,6 @@
   }
 }
 
-@media (max-width: 860px) {
-  .home-header__brand-tagline {
-    display: none;
-  }
-}
-
 /* --------------------------------------------------------------------------
    Mobile — hamburger drawer (desktop nav + right cluster hidden)
    -------------------------------------------------------------------------- */
@@ -547,12 +519,7 @@
   }
 
   .home-header__logo-img {
-    width: 44px;
-    height: 44px;
-  }
-
-  .home-header__brand-name {
-    font-size: 26px;
+    height: 40px;
   }
 
   .home-header__lang {
@@ -572,12 +539,7 @@
   }
 
   .home-header__logo-img {
-    width: 36px;
-    height: 36px;
-  }
-
-  .home-header__brand-name {
-    font-size: 20px;
+    height: 32px;
   }
 
   .home-header__lang {
