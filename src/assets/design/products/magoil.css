@@ -519,13 +519,13 @@
   border-color: #0891b2;
 }
 
-/* 영문 히어로의 아마존 구매 버튼 — 기본 버튼의 1.5배 */
+/* 영문 히어로의 아마존 구매 버튼 — 기본 버튼의 1.25배 */
 .mg-btn--amazon {
-  min-width: 240px;
-  height: 72px;
-  padding: 0 36px;
-  border-radius: 12px;
-  font-size: 22.5px;
+  min-width: 200px;
+  height: 60px;
+  padding: 0 30px;
+  border-radius: 10px;
+  font-size: 19px;
   font-weight: 600;
 }
 
