@@ -1232,3 +1232,118 @@
   font-size: 1em;
   color: inherit;
 }
+
+/* --------------------------------------------------------------------------
+   2026-12-30 "카탈로그랑 기술자료 크기가 달라, 기술자료 크기랑 통일":
+   한 줄 7칸이라 책이 작았다 — 칸 폭·간격·책 배율을 기술정보(한 줄 6칸)와 똑같이 하고,
+   7권은 4권 + 3권 두 줄로 가운데 정렬한다. 카탈로그 수가 늘어도 4권씩 줄이 이어진다.
+   -------------------------------------------------------------------------- */
+@media (min-width: 901px) {
+  .home .home-catalog {
+    --cat-scale: var(--book-scale);
+  }
+
+  .home .home-catalog__grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px 20px;
+    /* 기술정보 칸 4개 + 간격 3개. 칸 폭 = (100% - 간격 5개) / 6 */
+    width: calc((100% - 100px) * 4 / 6 + 60px);
+  }
+
+  .home .home-catalog__item {
+    flex: 0 0 calc((100% - 60px) / 4 - 0.05px);
+  }
+
+  .home .home-catalog__item-title {
+    min-height: 66px;
+  }
+
+  .home .home-catalog__book {
+    height: calc(325px * var(--cat-scale));
+  }
+}
+
+@media (max-width: 560px) {
+  .home-catalog__book {
+    height: 150px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2026-12-30 "Contact Us 도 너무 작다": PC 는 화면 배율 0.75 때문에 글자가 12px 로 보였다.
+   제목은 다른 구역 제목과 같은 크기, 본문은 실제 16~17px 로 보이게 키우고 흰 상자도 넓힌다.
+   (아래 px 값 × 0.75 = 실제 보이는 크기. 휴대폰은 원래 16px 라 그대로 둔다)
+   -------------------------------------------------------------------------- */
+@media (min-width: 901px) {
+  .home .home-contact__bg-wrap {
+    height: auto;
+    min-height: var(--contact-height);
+  }
+}
+
+@media (min-width: 1025px) {
+  .home .home-contact__inner {
+    box-sizing: border-box;
+    max-width: 1400px;
+    padding: 56px 20px 64px;
+  }
+
+  .home .home-contact__header {
+    margin-bottom: 32px;
+  }
+
+  .home .home-contact__title {
+    font-size: 56px;
+    line-height: 1.2;
+  }
+
+  .home .home-contact__card {
+    box-sizing: border-box;
+    padding: 48px 72px 52px;
+  }
+
+  .home .home-contact__address {
+    margin-bottom: 40px;
+    font-size: 23px;
+    line-height: 1.45;
+    text-wrap: balance;
+    word-break: keep-all;
+  }
+
+  .home .home-contact__grid {
+    gap: 40px 72px;
+  }
+
+  .home .home-contact__col {
+    gap: 40px;
+  }
+
+  .home .home-contact__label {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .home .home-contact__text {
+    min-width: 0;
+    font-size: 22px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .home .home-contact__web-item {
+    gap: 14px;
+  }
+
+  .home .home-contact__web-icon {
+    width: 30px;
+    height: 22px;
+  }
+
+  .home .home-contact__inquiry {
+    margin-top: 32px;
+    padding: 16px 40px;
+    font-size: 22px;
+  }
+}

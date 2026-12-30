@@ -21,10 +21,11 @@ import '@/assets/design/tech.css'
 const catalogSortOrders = [1, 2, 3, 4, 5, 6, 7] as const
 
 
+/* 기술자료 책(TechDocumentCard 의 techBookProps)과 같은 크기(2026-12-30 지시) */
 const catalogBookProps = {
   width: 230,
-  height: 330,
-  thickness: 36,
+  height: 325,
+  thickness: 18,
   rotate: 28,
   rotateHover: 12,
   transitionDuration: 0.35,
