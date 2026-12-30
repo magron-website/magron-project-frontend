@@ -52,7 +52,7 @@ export default function Magoil() {
             {i18n.language === 'en' ? (
               <div className="mg-cta-group">
                 <a
-                  className="mg-btn mg-btn--primary"
+                  className="mg-btn mg-btn--primary mg-btn--amazon"
                   href={AMAZON_US_URL}
                   target="_blank"
                   rel="noopener noreferrer"
