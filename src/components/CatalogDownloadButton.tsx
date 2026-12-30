@@ -24,7 +24,8 @@ export default function CatalogDownloadButton({
 }: CatalogDownloadButtonProps) {
   const { books } = useBooks()
   const lp = useLangPath()
-  const sortOrder = PRODUCT_SORT_ORDER[product]
+  /* 5번 카탈로그는 잉크로 바뀌었다. 교육용 키트 화면은 6번(FERROFLUID KIT) 카탈로그를 받아야 한다. (2026-12-30) */
+  const sortOrder = product === 'education' ? PRODUCT_SORT_ORDER.display : PRODUCT_SORT_ORDER[product]
   const pdfUrl = books.find((book) => book.sortOrder === sortOrder)?.pdfUrl
 
   if (pdfUrl) {

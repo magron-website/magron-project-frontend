@@ -64,7 +64,8 @@ type SocialLink = {
 }
 
 const SOCIAL_LINKS: SocialLink[] = [
-  { href: '#', label: 'LinkedIn', image: homeImages.socialLinkedIn },
+  /* LinkedIn 은 연결할 주소가 없어(#) 눌러도 아무 데도 가지 않아 뺐다(2026-12-30). 주소가 생기면
+     { href: 주소, label: 'LinkedIn', image: homeImages.socialLinkedIn } 를 다시 넣을 것. */
   {
     href: INSTAGRAM_URL,
     label: 'Instagram',

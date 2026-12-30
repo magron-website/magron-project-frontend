@@ -38,8 +38,22 @@ export default function Layout() {
     if (hash) {
       const target = document.getElementById(hash.slice(1))
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth' })
-        return
+        /* 다른 화면에서 카탈로그 메뉴를 누르면 사진과 목록이 늦게 들어와 자리가 아래로
+           밀린다(휴대폰은 700px 넘게). 3초 동안은 높이가 바뀔 때마다 다시 맞추고,
+           방문자가 직접 움직이면 바로 멈춘다. (2026-12-30) */
+        const align = () => target.scrollIntoView({ behavior: 'smooth' })
+        align()
+        const observer = new ResizeObserver(align)
+        observer.observe(document.body)
+        const stop = () => observer.disconnect()
+        const timer = window.setTimeout(stop, 3000)
+        const events = ['wheel', 'touchstart', 'keydown', 'mousedown'] as const
+        events.forEach((name) => window.addEventListener(name, stop, { passive: true }))
+        return () => {
+          stop()
+          window.clearTimeout(timer)
+          events.forEach((name) => window.removeEventListener(name, stop))
+        }
       }
     }
 

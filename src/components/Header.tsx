@@ -114,7 +114,7 @@ export default function Header() {
         <nav className="home-header__nav" aria-label={t('nav.products')}>
           <button
             type="button"
-            className={`home-header__nav-item home-header__nav-item--link${pathname === '/' ? ' home-header__nav-item--active' : ''}`}
+            className={`home-header__nav-item home-header__nav-item--link${barePath === '/' ? ' home-header__nav-item--active' : ''}`}
             onClick={goToTop}
           >
             {t('nav.home')}
@@ -129,7 +129,7 @@ export default function Header() {
               >
                 <button
                   type="button"
-                  className={`home-header__nav-item home-header__nav-item--trigger${companyOpen || pathname === '/company' ? ' home-header__nav-item--active' : ''}`}
+                  className={`home-header__nav-item home-header__nav-item--trigger${companyOpen || barePath === '/company' ? ' home-header__nav-item--active' : ''}`}
                   aria-expanded={companyOpen}
                   aria-haspopup="true"
                   onClick={goToCompany}
@@ -199,7 +199,7 @@ export default function Header() {
               <Link
                 key={key}
                 to={lp('/tech')}
-                className={`home-header__nav-item home-header__nav-item--link${pathname === '/tech' ? ' home-header__nav-item--active' : ''}`}
+                className={`home-header__nav-item home-header__nav-item--link${barePath === '/tech' ? ' home-header__nav-item--active' : ''}`}
               >
                 {t('nav.tech')}
               </Link>

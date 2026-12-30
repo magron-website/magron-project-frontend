@@ -1519,7 +1519,12 @@
 .home .home-catalog__download,
 .home .home-tech .tech-doc__download { order: 3; margin-top: auto; }
 .home .home-catalog__book-hint,
-.home .home-tech .tech-doc__hint { position: absolute; top: 100%; left: 50%; margin: 0; transform: translateX(-50%); white-space: nowrap; pointer-events: none; font-size: 12px; line-height: 14px; }
+.home .home-tech .tech-doc__hint {
+  /* 마우스를 올리면 나오는 안내. 책 아래에 두면 소제목과 겹쳐서 책 안쪽 아래에 띄운다 */
+  position: absolute; bottom: 12%; left: 0; right: 0; z-index: 2; box-sizing: border-box; width: max-content; max-width: 88%;
+  margin: 0 auto; padding: 5px 9px; border-radius: 4px; background: rgba(15, 31, 75, 0.88); color: #fff;
+  transform: none; white-space: normal; word-break: keep-all; pointer-events: none; font-size: 12px; line-height: 16px;
+}
 .home .home-catalog__item,
 .home .home-tech .tech-doc { gap: 20px; }
 .home .home-tech .tech-doc__title + .tech-doc__book-button + .tech-doc__desc { margin-top: -8px; }
@@ -1541,3 +1546,12 @@
 html:lang(zh) .home .home-catalog__item-title,
 html:lang(zh) .home .home-tech .tech-doc__title,
 html:lang(zh) .home .home-tech .tech-doc__title-text { word-break: normal; overflow-wrap: anywhere; }
+
+/* 메뉴의 제품정보·카탈로그를 누르면 구역 제목이 고정 머리글(96px)에 가려지던 것을 막는다 (2026-12-30) */
+.home #product-info { scroll-margin-top: 112px; }
+.home #products { scroll-margin-top: 92px; }
+
+@media (max-width: 1024px) {
+  .home #product-info { scroll-margin-top: 84px; }
+  .home #products { scroll-margin-top: 64px; }
+}
