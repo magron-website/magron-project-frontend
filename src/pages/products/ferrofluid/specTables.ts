@@ -61,6 +61,13 @@ const GREASE_NOTES = {
   zh: ['非液态，形态与润滑脂相同。'],
 } satisfies Record<Language, string[]>
 
+// MFF-M3630 은 개별 성적서가 아니라 카탈로그 값을 옮긴 것이라 출처를 따로 적는다
+const M3630_NOTE = {
+  ko: 'MFF-M3630 값은 카탈로그(2026년 12월) 기준입니다.',
+  en: 'MFF-M3630 values are taken from the catalogue (December 2026).',
+  zh: 'MFF-M3630 的数值以产品目录（2026 年 12 月）为准。',
+} satisfies Record<Language, string>
+
 /** 부식성 가스용 — MFF / MFF-M 시리즈. */
 export function corrosiveSpecTable(lang: Language): SpecTableData {
   return {
@@ -70,10 +77,12 @@ export function corrosiveSpecTable(lang: Language): SpecTableData {
     // 카탈로그에서 주황 테두리로 강조된 두 모델 — 리크 테스트 데이터가 공개된 모델이다
     highlight: ['MFF-M4251', 'MFF-M5070'],
     rows: [
-      { grade: 'MFF-M4251', cells: ['420', '5,100', '<1.5E-10', '<1.2E-12', 'Ok', '>280', '<-40', '2.198'] },
+      // 행 순서는 카탈로그(2026-12)와 같다
       { grade: 'MFF-M5070', cells: ['500', '7,000', '<1.5E-10', '<1.2E-12', 'Ok', '>280', '<-40', '2.240'] },
+      { grade: 'MFF-M4251', cells: ['420', '5,100', '<1.5E-10', '<1.2E-12', 'Ok', '>280', '<-40', '2.198'] },
+      { grade: 'MFF-M3630', cells: ['360', '3,050', '<5E-11', '<3.75E-13', 'Ok', '>280', '<-40', '2.160'] },
     ],
-    notes: NOTES[lang],
+    notes: [...NOTES[lang], M3630_NOTE[lang]],
   }
 }
 
