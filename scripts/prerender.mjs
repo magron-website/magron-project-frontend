@@ -31,6 +31,8 @@ const SITE_URL = 'https://magron.kr'
 // 한국어는 접두어 없이 기존 주소를 그대로 쓴다(쌓아둔 색인 유지).
 const LANGS = ['ko', 'en', 'zh']
 const LANG_PREFIX = { ko: '', en: '/en', zh: '/zh' }
+// 영어로만 있는 화면 — src/i18n/routing.ts 의 ENGLISH_ONLY_PATHS 와 같아야 한다.
+const langsFor = (route) => route.langs ?? LANGS
 const withLang = (lang, path) =>
   LANG_PREFIX[lang] ? (path === '/' ? `${LANG_PREFIX[lang]}/` : `${LANG_PREFIX[lang]}${path}`) : path
 // sitemap·hreflang에 적는 주소. GitHub Pages가 슬래시 없는 주소를 301 시키므로
@@ -205,6 +207,15 @@ const ROUTES = [
       'MFF-M4251 자성유체 증기압 20℃ 1.51×10⁻¹⁰ Pa(KOPTRI No. 25-09458, OECD TG 104), 1% 중량손실 282℃(KITECH TGA), 헬륨 누설 1×10⁻¹¹ Torr·ℓ/s 미만 등 시험값을 표로 정리했습니다.',
     heading: '자성유체 기술 데이터: 증기압·TGA·누설 시험값',
     body: '기술정보 PDF에 흩어져 있던 시험값을 한 화면에 표로 정리했습니다. 시험기관, 시험법, 측정 대상을 값마다 함께 적었습니다.',
+  },
+  {
+    path: '/daiwa-mag-seal-oil-replacement',
+    langs: ['en'],
+    title: 'Daiwa Mag Seal Oil Replacement: Step-by-Step | MAGRON',
+    description:
+      'How to replace mag seal oil in a Daiwa Magsealed reel: where the seals are, how many drops to use, and how to clean and refill them, with photos and video.',
+    heading: 'How to Replace Daiwa Mag Seal Oil',
+    body: 'Wipe out the old oil, place 1–2 drops of fresh mag seal oil on each magnetic seal, and turn the handle slowly until it settles.',
   },
 ]
 
@@ -385,9 +396,14 @@ async function renderRoute(page, origin, route) {
   }))
 
   const hasLocalizedHead = await page
-    .waitForFunction(() => document.head.querySelector('link[rel="alternate"][hreflang]') !== null, null, {
-      timeout: 5000,
-    })
+    .waitForFunction(
+      // 영어로만 있는 화면은 hreflang 이 없으므로, 그 언어 주소의 canonical 이 들어왔는지로 본다.
+      (path) =>
+        document.head.querySelector('link[rel="alternate"][hreflang]') !== null ||
+        document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')?.endsWith(`${path}/`),
+      route.path,
+      { timeout: 5000 },
+    )
     .then(() => true)
     .catch(() => false)
 
@@ -413,7 +429,9 @@ async function run() {
   // 10개 화면 × 3개 언어 = 30개 HTML. 언어마다 주소가 따로 있어야 검색엔진이
   // 영문·중문 내용을 각각 색인한다.
   const allRoutes = LANGS.flatMap((lang) =>
-    basePaths.map((r) => ({ ...r, lang, url: withLang(lang, r.path) })),
+    basePaths
+      .filter((r) => langsFor(r.meta ?? {}).includes(lang))
+      .map((r) => ({ ...r, lang, url: withLang(lang, r.path) })),
   )
 
   let browser
@@ -460,6 +478,7 @@ async function run() {
       await mkdir(homeDir, { recursive: true })
       await writeFile(join(homeDir, 'index.html'), rebaseNoscriptLinks(shell), 'utf8')
       for (const route of ROUTES) {
+        if (!langsFor(route).includes(lang)) continue
         const outDir = join(OUT, withLang(lang, route.path))
         await mkdir(outDir, { recursive: true })
         await writeFile(join(outDir, 'index.html'), applyRouteMeta(shell, route), 'utf8')
@@ -484,10 +503,10 @@ async function run() {
 
   // sitemap도 여기서 만든다. public/sitemap.xml을 손으로 관리하면 라우트가 늘 때마다
   // 잊어버리기 때문. 각 URL에 세 언어판 위치(hreflang)를 함께 적어 준다.
-  const sitemapPaths = ['/', ...ROUTES.map((r) => r.path)]
+  const sitemapPaths = [{ path: '/' }, ...ROUTES]
   const entries = LANGS.flatMap((lang) =>
-    sitemapPaths.map((path) => {
-      const alternates = [...LANGS.map((l) => [l, l]), ['ko', 'x-default']]
+    sitemapPaths.filter((r) => langsFor(r).includes(lang)).map(({ path, langs }) => {
+      const alternates = (langs ? [] : [...LANGS.map((l) => [l, l]), ['ko', 'x-default']])
         .map(
           ([target, hreflang]) =>
             `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${SITE_URL}${canonicalPath(target, path)}" />`,
@@ -499,7 +518,7 @@ async function run() {
         ...(LAST_UPDATED[path] ? [`    <lastmod>${LAST_UPDATED[path]}</lastmod>`] : []),
         `    <changefreq>${path === '/' ? 'weekly' : 'monthly'}</changefreq>`,
         `    <priority>${path === '/' ? '1.0' : '0.8'}</priority>`,
-        alternates,
+        ...(alternates ? [alternates] : []),
         '  </url>',
       ].join('\n')
     }),

@@ -19,6 +19,7 @@ export const LAST_UPDATED: Record<string, string> = {
   '/magnet': '2026-10-19',
   '/contact': '2026-10-16',
   '/privacy': '2026-10-16',
+  '/daiwa-mag-seal-oil-replacement': '2026-12-30',
 }
 
 export const LAST_UPDATED_LABEL: Record<Language, string> = {

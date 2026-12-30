@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import type { Language } from '@/i18n'
 import { LANGUAGES } from '@/i18n'
-import { toCanonicalPath } from '@/i18n/routing'
+import { ENGLISH_ONLY_PATHS, toCanonicalPath } from '@/i18n/routing'
 import { ROUTE_META, SITE_URL } from '@/seo/routeMeta'
 
 function upsertMeta(selector: string, attr: 'name' | 'property', key: string, content: string) {
@@ -33,6 +33,9 @@ function upsertAlternates(routePath: string) {
   document.head
     .querySelectorAll('link[rel="alternate"][hreflang]')
     .forEach((el) => el.remove())
+
+  // 영어로만 있는 화면은 다른 언어판이 없으므로 hreflang 을 달지 않는다.
+  if (ENGLISH_ONLY_PATHS.includes(routePath)) return
 
   const entries: Array<[string, string]> = [
     ...LANGUAGES.map(

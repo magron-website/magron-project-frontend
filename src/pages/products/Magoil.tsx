@@ -1,7 +1,9 @@
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import AnswerBlock from '@/components/AnswerBlock'
 import CatalogDownloadButton from '@/components/CatalogDownloadButton'
 import {
+  AMAZON_US_URL,
   PACKAGE_IMAGES,
   SEAL_STEP_IMAGES,
   heroReel,
@@ -10,10 +12,9 @@ import {
   sealPrincipleDiagram,
 } from '@/pages/products/magoil/content'
 import { Figure, Section, YouTubeEmbed } from '@/pages/products/magoil/components'
+import { MAG_SEAL_GUIDE_PATH } from '@/i18n/routing'
 import '@/assets/design/products/magoil.css'
-
-/** 아마존 미국 판매 페이지 — 영문 페이지 히어로에만 버튼으로 노출한다. */
-const AMAZON_US_URL = 'https://www.amazon.com/dp/B0BSTYXPCS'
+import '@/assets/design/mag-seal-guide.css'
 
 type Card = { title: string; description: string }
 
@@ -151,6 +152,13 @@ export default function Magoil() {
             watchUrl="https://youtu.be/iExN__XaRaQ"
             note={t('video.note', { ns: 'magoil' })}
           />
+          {i18n.language === 'en' ? (
+            <p className="mg-guide-link">
+              <Link to={`/en${MAG_SEAL_GUIDE_PATH}`}>
+                Step-by-step guide: how to replace Daiwa mag seal oil
+              </Link>
+            </p>
+          ) : null}
         </Section>
 
         {/* 6. 문의 CTA */}

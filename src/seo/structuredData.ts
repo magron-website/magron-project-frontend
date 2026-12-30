@@ -1,5 +1,5 @@
 import type { Language } from '@/i18n'
-import { toCanonicalPath } from '@/i18n/routing'
+import { MAG_SEAL_GUIDE_PATH, toCanonicalPath } from '@/i18n/routing'
 import { ROUTE_META, SITE_URL } from '@/seo/routeMeta'
 import { getPageAnswers } from '@/seo/answers'
 import { getProductImage } from '@/seo/productImages'
@@ -122,6 +122,18 @@ export function buildStructuredData(routePath: string, lang: Language): object[]
 
   const faq = buildFaqPage(routePath, lang)
   if (faq) nodes.push(faq)
+
+  if (routePath === MAG_SEAL_GUIDE_PATH) {
+    nodes.push({
+      '@type': 'VideoObject',
+      name: 'How to replace mag seal oil in a Daiwa Magsealed reel',
+      description: ROUTE_META[routePath].description.en,
+      thumbnailUrl: 'https://i.ytimg.com/vi/ejkORyBQZZs/hqdefault.jpg',
+      uploadDate: '2021-08-23T23:51:19-07:00',
+      duration: 'PT4M44S',
+      embedUrl: 'https://www.youtube.com/embed/ejkORyBQZZs',
+    })
+  }
 
   // dateModified 는 Product 가 아니라 문서(WebPage)의 속성이다. 실제로 고친 화면만 싣는다.
   const updated = LAST_UPDATED[routePath]

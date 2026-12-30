@@ -14,6 +14,9 @@ import sealStep3 from '@/assets/images/magoil/crops/seal-step-3.png'
 import internalCrossSection from '@/assets/images/magoil/crops/internal-crosssection.png'
 import internalCutaway from '@/assets/images/magoil/crops/internal-cutaway.png'
 
+/** 아마존 미국 판매 페이지 — 버튼은 영문 화면에만 둔다. */
+export const AMAZON_US_URL = 'https://www.amazon.com/dp/B0BSTYXPCS'
+
 export {
   heroReel,
   sealPrincipleDiagram,

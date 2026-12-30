@@ -18,6 +18,10 @@ export const LANG_PREFIX: Record<Language, string> = {
   zh: '/zh',
 }
 
+/** 영어로만 있는 화면. hreflang·sitemap 에 없는 언어판 주소를 적지 않기 위해 따로 둔다. */
+export const MAG_SEAL_GUIDE_PATH = '/daiwa-mag-seal-oil-replacement'
+export const ENGLISH_ONLY_PATHS: readonly string[] = [MAG_SEAL_GUIDE_PATH]
+
 /** 주소에서 언어와 언어 없는 경로를 분리한다. `/en/tech` → `{ lang:'en', path:'/tech' }` */
 export function splitLangPath(pathname: string): { lang: Language; path: string } {
   const normalized = pathname.replace(/\/+$/, '') || '/'

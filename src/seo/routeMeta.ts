@@ -186,4 +186,17 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       zh: 'MFF-M4251 磁流体试验数据：20℃ 蒸气压 1.51×10⁻¹⁰ Pa（KOPTRI，OECD TG 104），1% 失重温度 282℃（KITECH TGA），氦气泄漏低于 1×10⁻¹¹ Torr·L/s。',
     },
   },
+  // 영어로만 있는 화면(ENGLISH_ONLY_PATHS)이라 세 언어 자리에 같은 영문을 둔다.
+  '/daiwa-mag-seal-oil-replacement': {
+    title: {
+      ko: 'Daiwa Mag Seal Oil Replacement: Step-by-Step | MAGRON',
+      en: 'Daiwa Mag Seal Oil Replacement: Step-by-Step | MAGRON',
+      zh: 'Daiwa Mag Seal Oil Replacement: Step-by-Step | MAGRON',
+    },
+    description: {
+      ko: 'How to replace mag seal oil in a Daiwa Magsealed reel: where the seals are, how many drops to use, and how to clean and refill them, with photos and video.',
+      en: 'How to replace mag seal oil in a Daiwa Magsealed reel: where the seals are, how many drops to use, and how to clean and refill them, with photos and video.',
+      zh: 'How to replace mag seal oil in a Daiwa Magsealed reel: where the seals are, how many drops to use, and how to clean and refill them, with photos and video.',
+    },
+  },
 }

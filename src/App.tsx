@@ -7,7 +7,8 @@ import Contact from '@/pages/Contact'
 import Privacy from '@/pages/Privacy'
 import SealComparison from '@/pages/SealComparison'
 import TechData from '@/pages/TechData'
-import { LANG_PREFIX } from '@/i18n/routing'
+import MagSealGuide from '@/pages/MagSealGuide'
+import { LANG_PREFIX, MAG_SEAL_GUIDE_PATH } from '@/i18n/routing'
 import {
   Display,
   Education,
@@ -58,6 +59,10 @@ function App() {
           {pageRoutes()}
           <Route path={LANG_PREFIX.en.slice(1)}>{pageRoutes()}</Route>
           <Route path={LANG_PREFIX.zh.slice(1)}>{pageRoutes()}</Route>
+          {/* 영어로만 있는 가이드. 언어 버튼을 누르면 그 언어의 맥오일 화면으로 보낸다. */}
+          <Route path={`/en${MAG_SEAL_GUIDE_PATH}`} element={<MagSealGuide />} />
+          <Route path={MAG_SEAL_GUIDE_PATH} element={<Navigate to="/magoil" replace />} />
+          <Route path={`/zh${MAG_SEAL_GUIDE_PATH}`} element={<Navigate to="/zh/magoil" replace />} />
           {/* GitHub Pages serves docs/404.html for any unmatched deep link, so
               the app boots with a path no route claims. Without this the shell
               would render blank; send those visitors to the home page. */}
