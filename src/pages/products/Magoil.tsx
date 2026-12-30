@@ -78,21 +78,6 @@ export default function Magoil() {
       <AnswerBlock routePath="/magoil" />
 
       <div className="mg-page__body">
-        {/* 영어로만 있는 교체 가이드 안내. 아마존 버튼보다 튀지 않게 테두리 버튼을 쓴다. */}
-        {i18n.language === 'en' ? (
-          <Link className="mg-guide-card" to={`/en${MAG_SEAL_GUIDE_PATH}`}>
-            <img src={guideCardImage} alt="" width={960} height={720} />
-            <span className="mg-guide-card__body">
-              <strong className="mg-guide-card__title">How to replace the oil in your reel</strong>
-              <span className="mg-guide-card__text">
-                Follow 7 steps with photos and a video. See where the mag seals are and how many
-                drops each one needs.
-              </span>
-              <span className="mg-guide-card__button">Read the step-by-step guide</span>
-            </span>
-          </Link>
-        ) : null}
-
         {/* 2. 금속 병 타입 (magoil_2) */}
         <Section title={t('metal.title', { ns: 'magoil' })}>
           <div className="mg-prose">
@@ -168,6 +153,20 @@ export default function Magoil() {
             watchUrl="https://youtu.be/iExN__XaRaQ"
             note={t('video.note', { ns: 'magoil' })}
           />
+          {/* 영어로만 있는 교체 가이드 안내. 아마존 버튼보다 튀지 않게 테두리 버튼을 쓴다. */}
+          {i18n.language === 'en' ? (
+            <Link className="mg-guide-card" to={`/en${MAG_SEAL_GUIDE_PATH}`}>
+              <img src={guideCardImage} alt="" width={960} height={720} />
+              <span className="mg-guide-card__body">
+                <strong className="mg-guide-card__title">How to replace the oil in your reel</strong>
+                <span className="mg-guide-card__text">
+                  Follow 7 steps with photos and a video. See where the mag seals are and how many
+                  drops each one needs.
+                </span>
+                <span className="mg-guide-card__button">Read the step-by-step guide</span>
+              </span>
+            </Link>
+          ) : null}
         </Section>
 
         {/* 6. 문의 CTA */}

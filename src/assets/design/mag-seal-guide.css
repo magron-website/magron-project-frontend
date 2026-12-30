@@ -252,9 +252,11 @@
 /* 맥오일 화면(영문)에서 가이드로 가는 안내 상자. 상자 전체가 링크다. */
 .mg-guide-card {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
+  grid-template-columns: 230px minmax(0, 1fr);
   align-items: center;
-  margin-top: 24px;
+  /* 바로 위 교체 영상과 같은 폭으로 맞춰 한 묶음으로 보이게 한다. */
+  max-width: 680px;
+  margin: 20px auto 0;
   overflow: hidden;
   border: 2px solid var(--mg-ocean);
   border-radius: 14px;
@@ -275,12 +277,12 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 24px 32px;
+  padding: 22px 26px;
 }
 
 .mg-guide-card__title {
   color: var(--mg-ocean-deep);
-  font-size: 24px;
+  font-size: 21px;
   line-height: 1.3;
   text-wrap: balance;
 }
