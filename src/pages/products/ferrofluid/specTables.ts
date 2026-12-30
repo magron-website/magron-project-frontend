@@ -61,12 +61,13 @@ const GREASE_NOTES = {
   zh: ['非液态，形态与润滑脂相同。'],
 } satisfies Record<Language, string[]>
 
-// MFF-M3630 은 개별 성적서가 아니라 카탈로그 값을 옮긴 것이라 출처를 따로 적는다
-const M3630_NOTE = {
-  ko: 'MFF-M3630 값은 카탈로그(2026년 12월) 기준입니다.',
-  en: 'MFF-M3630 values are taken from the catalogue (December 2026).',
-  zh: 'MFF-M3630 的数值以产品目录（2026 年 12 月）为准。',
-} satisfies Record<Language, string>
+// 부식성 가스용 표는 카탈로그 사양값이다(사용자 결정 2026-12-30). KOPTRI 실측(MFF-M4251 20℃ 1.51E-10 Pa)과
+// 다르므로 "KOPTRI 에서 측정한 값"이라고 적지 않고 시험 자료 위치만 안내한다.
+const CORROSIVE_NOTES = {
+  ko: [NOTES.ko[0], '표의 값은 카탈로그(2026년 12월) 사양입니다. 한국고분자시험연구소(KOPTRI) 증기압 시험 자료는 기술정보 페이지에서 확인할 수 있습니다.'],
+  en: [NOTES.en[0], 'Values are catalogue specifications (December 2026). The KOPTRI vapor pressure test data is available on the Technical Information page.'],
+  zh: [NOTES.zh[0], '表中数值为产品目录（2026 年 12 月）规格。韩国高分子试验研究所（KOPTRI）的蒸气压试验资料可在技术信息页面查阅。'],
+} satisfies Record<Language, string[]>
 
 /** 부식성 가스용 — MFF / MFF-M 시리즈. */
 export function corrosiveSpecTable(lang: Language): SpecTableData {
@@ -78,11 +79,11 @@ export function corrosiveSpecTable(lang: Language): SpecTableData {
     highlight: ['MFF-M4251', 'MFF-M5070'],
     rows: [
       // 행 순서는 카탈로그(2026-12)와 같다
-      { grade: 'MFF-M5070', cells: ['500', '7,000', '<1.5E-10', '<1.2E-12', 'Ok', '>280', '<-40', '2.240'] },
-      { grade: 'MFF-M4251', cells: ['420', '5,100', '<1.5E-10', '<1.2E-12', 'Ok', '>280', '<-40', '2.198'] },
+      { grade: 'MFF-M5070', cells: ['500', '7,000', '<5E-11', '<3.75E-13', 'Ok', '>280', '<-40', '2.240'] },
+      { grade: 'MFF-M4251', cells: ['420', '5,100', '<5E-11', '<3.75E-13', 'Ok', '>280', '<-40', '2.198'] },
       { grade: 'MFF-M3630', cells: ['360', '3,050', '<5E-11', '<3.75E-13', 'Ok', '>280', '<-40', '2.160'] },
     ],
-    notes: [...NOTES[lang], M3630_NOTE[lang]],
+    notes: CORROSIVE_NOTES[lang],
   }
 }
 

@@ -62,7 +62,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
     },
     description: {
       ko: '회전축 주변의 유해가스 누출·분진 유입·진공도 저하를 자성유체 기반 비접촉 씰링으로 차단합니다. 부식성/비부식성 가스용 MFF·MFS·MFH 시리즈를 제공합니다.',
-      en: 'Ferrofluid for non-contact rotary-shaft seals. PFPE MFF-M for corrosive gas (vapor pressure ≤1.5×10⁻¹⁰ Pa at 20℃); MFS silicone and MFH hydrocarbon series.',
+      en: 'Ferrofluid for non-contact rotary-shaft seals. PFPE MFF-M for corrosive gas (vapor pressure <5×10⁻¹¹ Pa at 20℃); MFS silicone and MFH hydrocarbon series.',
       zh: '采用磁流体非接触密封，阻隔旋转轴周围的有害气体泄漏、粉尘侵入与真空度下降。提供适用于腐蚀性/非腐蚀性气体的 MFF·MFS·MFH 系列。',
     },
   },
