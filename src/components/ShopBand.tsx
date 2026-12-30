@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { LANGUAGES, type Language } from '@/i18n'
-import { SHOP_URL, shopProductUrl } from '@/lib/shop'
+import { SHOP_URL, isShopLive, shopProductUrl } from '@/lib/shop'
 import kitDiy from '@/assets/images/shop/kit-diy.webp'
 import kitDisplay from '@/assets/images/shop/kit-display.webp'
 import education from '@/assets/images/shop/education.webp'
@@ -19,6 +19,8 @@ export default function ShopBand() {
   const lang: Language = (LANGUAGES as readonly string[]).includes(i18n.language)
     ? (i18n.language as Language)
     : 'ko'
+
+  if (!isShopLive(lang)) return null
 
   return (
     <section className="shop-band" aria-labelledby="shop-band-title">

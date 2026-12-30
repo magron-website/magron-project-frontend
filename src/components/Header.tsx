@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import '@/assets/design/header.css'
 import { homeImages } from '@/assets/images/homeImages'
-import { SHOP_URL } from '@/lib/shop'
+import { isShopLive, shopUrl } from '@/lib/shop'
 import { PRODUCT_PAGE_PATHS } from '@/pages/products/productRoutes'
 import { LANGUAGES, type Language } from '@/i18n'
 import { splitLangPath, useLangPath, withLang } from '@/i18n/routing'
@@ -57,6 +57,7 @@ export default function Header() {
   const { path: barePath } = splitLangPath(pathname)
   const isProductPage = PRODUCT_PAGE_PATH_LIST.includes(barePath)
   const currentLang = i18n.language as Language
+  const shopLive = isShopLive(currentLang)
 
   const goToTop = () => {
     setCompanyOpen(false)
@@ -281,12 +282,12 @@ export default function Header() {
           </div>
 
           <a
-            className="home-header__shop"
-            href={SHOP_URL[currentLang] ?? SHOP_URL.ko}
+            className={`home-header__shop${shopLive ? ' home-header__shop--live' : ''}`}
+            href={shopUrl(currentLang)}
             target="_blank"
             rel="noopener noreferrer"
           >
-            <ShopIcon />
+            {shopLive && <ShopIcon />}
             <span className="home-header__shop-text">{t('shop')}</span>
           </a>
         </div>
@@ -377,13 +378,13 @@ export default function Header() {
             </div>
 
             <a
-              className="home-header__mobile-shop"
-              href={SHOP_URL[currentLang] ?? SHOP_URL.ko}
+              className={`home-header__mobile-shop${shopLive ? ' home-header__shop--live' : ''}`}
+              href={shopUrl(currentLang)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
             >
-              <ShopIcon />
+              {shopLive && <ShopIcon />}
               {t('shop')}
             </a>
           </nav>

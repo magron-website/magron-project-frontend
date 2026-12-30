@@ -723,8 +723,7 @@
 }
 
 /* 쇼핑몰 버튼을 눈에 띄게 (2026-12-30): 흰 버튼 → 진한 파랑 + 장바구니 그림 */
-.home-header .home-header__shop,
-.home-header .home-header__mobile-shop {
+.home-header .home-header__shop--live {
   gap: 7px;
   background: #1d3fc4;
   box-shadow: none;
@@ -732,13 +731,13 @@
   font-weight: 700;
 }
 
-.home-header .home-header__shop:hover {
+.home-header .home-header__shop--live:hover {
   background: #0b1f5c;
   box-shadow: none;
 }
 
-.home-header .home-header__shop .home-header__shop-text,
-.home-header .home-header__shop:hover .home-header__shop-text {
+.home-header .home-header__shop--live .home-header__shop-text,
+.home-header .home-header__shop--live:hover .home-header__shop-text {
   color: #fff;
   font-weight: 700;
 }
