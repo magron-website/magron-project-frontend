@@ -12,10 +12,13 @@ import {
 import { Figure, Section, YouTubeEmbed } from '@/pages/products/magoil/components'
 import '@/assets/design/products/magoil.css'
 
+/** 아마존 미국 판매 페이지 — 영문 페이지 히어로에만 버튼으로 노출한다. */
+const AMAZON_US_URL = 'https://www.amazon.com/dp/B0BSTYXPCS'
+
 type Card = { title: string; description: string }
 
 export default function Magoil() {
-  const { t } = useTranslation(['magoil', 'product'])
+  const { t, i18n } = useTranslation(['magoil', 'product'])
   const opts = { returnObjects: true, ns: 'magoil' } as const
   const heroPoints = t('heroPoints', opts) as unknown as Card[]
   const packagePoints = t('metal.points', opts) as unknown as string[]
@@ -46,6 +49,18 @@ export default function Magoil() {
                 </article>
               ))}
             </div>
+            {i18n.language === 'en' ? (
+              <div className="mg-cta-group">
+                <a
+                  className="mg-btn mg-btn--primary"
+                  href={AMAZON_US_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Buy on Amazon (USA)
+                </a>
+              </div>
+            ) : null}
           </div>
           <div className="mg-hero__visual">
             <img
