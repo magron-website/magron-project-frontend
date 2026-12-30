@@ -1,5 +1,13 @@
 const home = {
   ko: {
+    shopBand: {
+      title: '마그론 온라인 쇼핑몰',
+      lead: '자성유체 키트와 재료를 바로 주문하세요',
+      button: '쇼핑몰 가기',
+      kitDiy: '제작키트 5인용',
+      kitDisplay: '실험키트',
+      education: '교육용 자성유체',
+    },
     /* 홈의 <h1>. 디자인상 큰 제목 자리가 없어 화면에는 숨기고 검색엔진·스크린리더에만
        읽힌다 (display:none이 아니라 sr-only라서 색인·낭독 모두 정상). */
     pageHeading: '자성유체·자성소재 전문 제조사 (주)마그론',
@@ -27,6 +35,14 @@ const home = {
     },
   },
   en: {
+    shopBand: {
+      title: 'MAGRON Online Shop',
+      lead: 'Order ferrofluid kits and materials from the maker',
+      button: 'Visit the shop',
+      kitDiy: 'DIY Kit for 5',
+      kitDisplay: 'Display Kit',
+      education: 'For Education',
+    },
     pageHeading: 'MAGRON — Ferrofluid and Magnetic Materials Specialist',
     catalog: {
       heading: 'Catalog',
@@ -53,6 +69,14 @@ const home = {
     },
   },
   zh: {
+    shopBand: {
+      title: 'MAGRON 在线商店',
+      lead: '直接订购磁流体套件和材料',
+      button: '前往商店',
+      kitDiy: '制作套件（5人）',
+      kitDisplay: '实验套件',
+      education: '教育用磁流体',
+    },
     pageHeading: 'MAGRON 玛格龙 — 磁流体与磁性材料专业制造商',
     catalog: {
       heading: '产品目录',
