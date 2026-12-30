@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import '@/assets/design/header.css'
 import { homeImages } from '@/assets/images/homeImages'
+import { SHOP_URL } from '@/lib/shop'
 import { PRODUCT_PAGE_PATHS } from '@/pages/products/productRoutes'
 import { LANGUAGES, type Language } from '@/i18n'
 import { splitLangPath, useLangPath, withLang } from '@/i18n/routing'
@@ -29,6 +30,20 @@ const LANG_META: Record<Language, { label: string }> = {
 }
 
 const PRODUCT_PAGE_PATH_LIST = Object.values(PRODUCT_PAGE_PATHS)
+
+function ShopIcon() {
+  return (
+    <svg className="home-header__shop-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <path
+        d="M5 8h14l1 12H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
 
 export default function Header() {
   const navigate = useNavigate()
@@ -263,10 +278,11 @@ export default function Header() {
 
           <a
             className="home-header__shop"
-            href="https://www.ferrofluidshop.com/"
+            href={SHOP_URL[currentLang] ?? SHOP_URL.ko}
             target="_blank"
             rel="noopener noreferrer"
           >
+            <ShopIcon />
             <span className="home-header__shop-text">{t('shop')}</span>
           </a>
         </div>
@@ -358,11 +374,12 @@ export default function Header() {
 
             <a
               className="home-header__mobile-shop"
-              href="https://www.ferrofluidshop.com/"
+              href={SHOP_URL[currentLang] ?? SHOP_URL.ko}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
             >
+              <ShopIcon />
               {t('shop')}
             </a>
           </nav>

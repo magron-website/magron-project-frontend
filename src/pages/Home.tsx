@@ -6,6 +6,7 @@ import HeroCarousel from '@/components/HeroCarousel'
 import AnswerBlock from '@/components/AnswerBlock'
 import { getPageAnswers } from '@/seo/answers'
 import { KEY_FIGURES_VISIBLE } from '@/seo/keyFigures'
+import ShopBand from '@/components/ShopBand'
 import KeyFigures from '@/components/KeyFigures'
 import { LANGUAGES, type Language } from '@/i18n'
 import { LAST_UPDATED, LAST_UPDATED_LABEL } from '@/seo/lastUpdated'
@@ -316,6 +317,7 @@ export default function Home() {
       <h1 className="sr-only">{t('pageHeading')}</h1>
       <HomeHero />
       <HomeProducts />
+      <ShopBand />
       <HomeCatalog />
       <HomeTech />
       <HomeContact />
